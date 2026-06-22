@@ -1,0 +1,911 @@
+Date,Product,Category,Quantity,Unit_Price,Total_Amount,Customer_ID,Store_Location
+2024-01-01,Laptop,Electronics,1,999.99,999.99,C001,New York
+2024-01-01,Coffee Maker,Appliances,2,79.99,159.98,C002,Los Angeles
+2024-01-01,Desk Chair,Furniture,1,299.99,299.99,C003,Chicago
+2024-01-01,USB Cable,Electronics,5,9.99,49.95,C004,Houston
+2024-01-01,Microwave,Appliances,1,149.99,149.99,C005,Phoenix
+2024-01-01,Bookshelf,Furniture,1,199.99,199.99,C006,Philadelphia
+2024-01-01,Wireless Mouse,Electronics,3,29.99,89.97,C007,San Antonio
+2024-01-01,Blender,Appliances,1,89.99,89.99,C008,San Diego
+2024-01-01,Office Desk,Furniture,1,449.99,449.99,C009,Dallas
+2024-01-01,HDMI Cable,Electronics,10,14.99,149.90,C010,San Jose
+2024-01-02,Toaster,Appliances,2,39.99,79.98,C011,Austin
+2024-01-02,Standing Lamp,Furniture,1,79.99,79.99,C012,Jacksonville
+2024-01-02,Keyboard,Electronics,2,119.99,239.98,C013,Fort Worth
+2024-01-02,Air Fryer,Appliances,1,129.99,129.99,C014,Columbus
+2024-01-02,Nightstand,Furniture,1,149.99,149.99,C015,Charlotte
+2024-01-02,Monitor,Electronics,1,349.99,349.99,C016,San Francisco
+2024-01-02,Coffee Grinder,Appliances,1,59.99,59.99,C017,Indianapolis
+2024-01-02,Office Cabinet,Furniture,1,279.99,279.99,C018,Austin
+2024-01-02,Webcam,Electronics,1,89.99,89.99,C019,Memphis
+2024-01-02,Dishwasher,Appliances,1,599.99,599.99,C020,Boston
+2024-01-03,Laptop,Electronics,1,999.99,999.99,C021,New York
+2024-01-03,Coffee Maker,Appliances,2,79.99,159.98,C022,Los Angeles
+2024-01-03,Desk Chair,Furniture,1,299.99,299.99,C023,Chicago
+2024-01-03,USB Cable,Electronics,5,9.99,49.95,C024,Houston
+2024-01-03,Microwave,Appliances,1,149.99,149.99,C025,Phoenix
+2024-01-03,Bookshelf,Furniture,1,199.99,199.99,C026,Philadelphia
+2024-01-03,Wireless Mouse,Electronics,3,29.99,89.97,C027,San Antonio
+2024-01-03,Blender,Appliances,1,89.99,89.99,C028,San Diego
+2024-01-03,Office Desk,Furniture,1,449.99,449.99,C029,Dallas
+2024-01-03,HDMI Cable,Electronics,10,14.99,149.90,C030,San Jose
+2024-01-04,Toaster,Appliances,2,39.99,79.98,C031,Austin
+2024-01-04,Standing Lamp,Furniture,1,79.99,79.99,C032,Jacksonville
+2024-01-04,Keyboard,Electronics,2,119.99,239.98,C033,Fort Worth
+2024-01-04,Air Fryer,Appliances,1,129.99,129.99,C034,Columbus
+2024-01-04,Nightstand,Furniture,1,149.99,149.99,C035,Charlotte
+2024-01-04,Monitor,Electronics,1,349.99,349.99,C036,San Francisco
+2024-01-04,Coffee Grinder,Appliances,1,59.99,59.99,C037,Indianapolis
+2024-01-04,Office Cabinet,Furniture,1,279.99,279.99,C038,Austin
+2024-01-04,Webcam,Electronics,1,89.99,89.99,C039,Memphis
+2024-01-04,Dishwasher,Appliances,1,599.99,599.99,C040,Boston
+2024-01-05,Laptop,Electronics,1,999.99,999.99,C041,New York
+2024-01-05,Coffee Maker,Appliances,2,79.99,159.98,C042,Los Angeles
+2024-01-05,Desk Chair,Furniture,1,299.99,299.99,C043,Chicago
+2024-01-05,USB Cable,Electronics,5,9.99,49.95,C044,Houston
+2024-01-05,Microwave,Appliances,1,149.99,149.99,C045,Phoenix
+2024-01-05,Bookshelf,Furniture,1,199.99,199.99,C046,Philadelphia
+2024-01-05,Wireless Mouse,Electronics,3,29.99,89.97,C047,San Antonio
+2024-01-05,Blender,Appliances,1,89.99,89.99,C048,San Diego
+2024-01-05,Office Desk,Furniture,1,449.99,449.99,C049,Dallas
+2024-01-05,HDMI Cable,Electronics,10,14.99,149.90,C050,San Jose
+2024-01-06,Toaster,Appliances,2,39.99,79.98,C051,Austin
+2024-01-06,Standing Lamp,Furniture,1,79.99,79.99,C052,Jacksonville
+2024-01-06,Keyboard,Electronics,2,119.99,239.98,C053,Fort Worth
+2024-01-06,Air Fryer,Appliances,1,129.99,129.99,C054,Columbus
+2024-01-06,Nightstand,Furniture,1,149.99,149.99,C055,Charlotte
+2024-01-06,Monitor,Electronics,1,349.99,349.99,C056,San Francisco
+2024-01-06,Coffee Grinder,Appliances,1,59.99,59.99,C057,Indianapolis
+2024-01-06,Office Cabinet,Furniture,1,279.99,279.99,C058,Austin
+2024-01-06,Webcam,Electronics,1,89.99,89.99,C059,Memphis
+2024-01-06,Dishwasher,Appliances,1,599.99,599.99,C060,Boston
+2024-01-07,Laptop,Electronics,1,999.99,999.99,C061,New York
+2024-01-07,Coffee Maker,Appliances,2,79.99,159.98,C062,Los Angeles
+2024-01-07,Desk Chair,Furniture,1,299.99,299.99,C063,Chicago
+2024-01-07,USB Cable,Electronics,5,9.99,49.95,C064,Houston
+2024-01-07,Microwave,Appliances,1,149.99,149.99,C065,Phoenix
+2024-01-07,Bookshelf,Furniture,1,199.99,199.99,C066,Philadelphia
+2024-01-07,Wireless Mouse,Electronics,3,29.99,89.97,C067,San Antonio
+2024-01-07,Blender,Appliances,1,89.99,89.99,C068,San Diego
+2024-01-07,Office Desk,Furniture,1,449.99,449.99,C069,Dallas
+2024-01-07,HDMI Cable,Electronics,10,14.99,149.90,C070,San Jose
+2024-01-08,Toaster,Appliances,2,39.99,79.98,C071,Austin
+2024-01-08,Standing Lamp,Furniture,1,79.99,79.99,C072,Jacksonville
+2024-01-08,Keyboard,Electronics,2,119.99,239.98,C073,Fort Worth
+2024-01-08,Air Fryer,Appliances,1,129.99,129.99,C074,Columbus
+2024-01-08,Nightstand,Furniture,1,149.99,149.99,C075,Charlotte
+2024-01-08,Monitor,Electronics,1,349.99,349.99,C076,San Francisco
+2024-01-08,Coffee Grinder,Appliances,1,59.99,59.99,C077,Indianapolis
+2024-01-08,Office Cabinet,Furniture,1,279.99,279.99,C078,Austin
+2024-01-08,Webcam,Electronics,1,89.99,89.99,C079,Memphis
+2024-01-08,Dishwasher,Appliances,1,599.99,599.99,C080,Boston
+2024-01-09,Laptop,Electronics,1,999.99,999.99,C081,New York
+2024-01-09,Coffee Maker,Appliances,2,79.99,159.98,C082,Los Angeles
+2024-01-09,Desk Chair,Furniture,1,299.99,299.99,C083,Chicago
+2024-01-09,USB Cable,Electronics,5,9.99,49.95,C084,Houston
+2024-01-09,Microwave,Appliances,1,149.99,149.99,C085,Phoenix
+2024-01-09,Bookshelf,Furniture,1,199.99,199.99,C086,Philadelphia
+2024-01-09,Wireless Mouse,Electronics,3,29.99,89.97,C087,San Antonio
+2024-01-09,Blender,Appliances,1,89.99,89.99,C088,San Diego
+2024-01-09,Office Desk,Furniture,1,449.99,449.99,C089,Dallas
+2024-01-09,HDMI Cable,Electronics,10,14.99,149.90,C090,San Jose
+2024-01-10,Toaster,Appliances,2,39.99,79.98,C091,Austin
+2024-01-10,Standing Lamp,Furniture,1,79.99,79.99,C092,Jacksonville
+2024-01-10,Keyboard,Electronics,2,119.99,239.98,C093,Fort Worth
+2024-01-10,Air Fryer,Appliances,1,129.99,129.99,C094,Columbus
+2024-01-10,Nightstand,Furniture,1,149.99,149.99,C095,Charlotte
+2024-01-10,Monitor,Electronics,1,349.99,349.99,C096,San Francisco
+2024-01-10,Coffee Grinder,Appliances,1,59.99,59.99,C097,Indianapolis
+2024-01-10,Office Cabinet,Furniture,1,279.99,279.99,C098,Austin
+2024-01-10,Webcam,Electronics,1,89.99,89.99,C099,Memphis
+2024-01-10,Dishwasher,Appliances,1,599.99,599.99,C100,Boston
+2024-01-11,Laptop,Electronics,1,999.99,999.99,C101,New York
+2024-01-11,Coffee Maker,Appliances,2,79.99,159.98,C102,Los Angeles
+2024-01-11,Desk Chair,Furniture,1,299.99,299.99,C103,Chicago
+2024-01-11,USB Cable,Electronics,5,9.99,49.95,C104,Houston
+2024-01-11,Microwave,Appliances,1,149.99,149.99,C105,Phoenix
+2024-01-11,Bookshelf,Furniture,1,199.99,199.99,C106,Philadelphia
+2024-01-11,Wireless Mouse,Electronics,3,29.99,89.97,C107,San Antonio
+2024-01-11,Blender,Appliances,1,89.99,89.99,C108,San Diego
+2024-01-11,Office Desk,Furniture,1,449.99,449.99,C109,Dallas
+2024-01-11,HDMI Cable,Electronics,10,14.99,149.90,C110,San Jose
+2024-01-12,Toaster,Appliances,2,39.99,79.98,C111,Austin
+2024-01-12,Standing Lamp,Furniture,1,79.99,79.99,C112,Jacksonville
+2024-01-12,Keyboard,Electronics,2,119.99,239.98,C113,Fort Worth
+2024-01-12,Air Fryer,Appliances,1,129.99,129.99,C114,Columbus
+2024-01-12,Nightstand,Furniture,1,149.99,149.99,C115,Charlotte
+2024-01-12,Monitor,Electronics,1,349.99,349.99,C116,San Francisco
+2024-01-12,Coffee Grinder,Appliances,1,59.99,59.99,C117,Indianapolis
+2024-01-12,Office Cabinet,Furniture,1,279.99,279.99,C118,Austin
+2024-01-12,Webcam,Electronics,1,89.99,89.99,C119,Memphis
+2024-01-12,Dishwasher,Appliances,1,599.99,599.99,C120,Boston
+2024-01-13,Laptop,Electronics,1,999.99,999.99,C121,New York
+2024-01-13,Coffee Maker,Appliances,2,79.99,159.98,C122,Los Angeles
+2024-01-13,Desk Chair,Furniture,1,299.99,299.99,C123,Chicago
+2024-01-13,USB Cable,Electronics,5,9.99,49.95,C124,Houston
+2024-01-13,Microwave,Appliances,1,149.99,149.99,C125,Phoenix
+2024-01-13,Bookshelf,Furniture,1,199.99,199.99,C126,Philadelphia
+2024-01-13,Wireless Mouse,Electronics,3,29.99,89.97,C127,San Antonio
+2024-01-13,Blender,Appliances,1,89.99,89.99,C128,San Diego
+2024-01-13,Office Desk,Furniture,1,449.99,449.99,C129,Dallas
+2024-01-13,HDMI Cable,Electronics,10,14.99,149.90,C130,San Jose
+2024-01-14,Toaster,Appliances,2,39.99,79.98,C131,Austin
+2024-01-14,Standing Lamp,Furniture,1,79.99,79.99,C132,Jacksonville
+2024-01-14,Keyboard,Electronics,2,119.99,239.98,C133,Fort Worth
+2024-01-14,Air Fryer,Appliances,1,129.99,129.99,C134,Columbus
+2024-01-14,Nightstand,Furniture,1,149.99,149.99,C135,Charlotte
+2024-01-14,Monitor,Electronics,1,349.99,349.99,C136,San Francisco
+2024-01-14,Coffee Grinder,Appliances,1,59.99,59.99,C137,Indianapolis
+2024-01-14,Office Cabinet,Furniture,1,279.99,279.99,C138,Austin
+2024-01-14,Webcam,Electronics,1,89.99,89.99,C139,Memphis
+2024-01-14,Dishwasher,Appliances,1,599.99,599.99,C140,Boston
+2024-01-15,Laptop,Electronics,1,999.99,999.99,C141,New York
+2024-01-15,Coffee Maker,Appliances,2,79.99,159.98,C142,Los Angeles
+2024-01-15,Desk Chair,Furniture,1,299.99,299.99,C143,Chicago
+2024-01-15,USB Cable,Electronics,5,9.99,49.95,C144,Houston
+2024-01-15,Microwave,Appliances,1,149.99,149.99,C145,Phoenix
+2024-01-15,Bookshelf,Furniture,1,199.99,199.99,C146,Philadelphia
+2024-01-15,Wireless Mouse,Electronics,3,29.99,89.97,C147,San Antonio
+2024-01-15,Blender,Appliances,1,89.99,89.99,C148,San Diego
+2024-01-15,Office Desk,Furniture,1,449.99,449.99,C149,Dallas
+2024-01-15,HDMI Cable,Electronics,10,14.99,149.90,C150,San Jose
+2024-01-16,Toaster,Appliances,2,39.99,79.98,C151,Austin
+2024-01-16,Standing Lamp,Furniture,1,79.99,79.99,C152,Jacksonville
+2024-01-16,Keyboard,Electronics,2,119.99,239.98,C153,Fort Worth
+2024-01-16,Air Fryer,Appliances,1,129.99,129.99,C154,Columbus
+2024-01-16,Nightstand,Furniture,1,149.99,149.99,C155,Charlotte
+2024-01-16,Monitor,Electronics,1,349.99,349.99,C156,San Francisco
+2024-01-16,Coffee Grinder,Appliances,1,59.99,59.99,C157,Indianapolis
+2024-01-16,Office Cabinet,Furniture,1,279.99,279.99,C158,Austin
+2024-01-16,Webcam,Electronics,1,89.99,89.99,C159,Memphis
+2024-01-16,Dishwasher,Appliances,1,599.99,599.99,C160,Boston
+2024-01-17,Laptop,Electronics,1,999.99,999.99,C161,New York
+2024-01-17,Coffee Maker,Appliances,2,79.99,159.98,C162,Los Angeles
+2024-01-17,Desk Chair,Furniture,1,299.99,299.99,C163,Chicago
+2024-01-17,USB Cable,Electronics,5,9.99,49.95,C164,Houston
+2024-01-17,Microwave,Appliances,1,149.99,149.99,C165,Phoenix
+2024-01-17,Bookshelf,Furniture,1,199.99,199.99,C166,Philadelphia
+2024-01-17,Wireless Mouse,Electronics,3,29.99,89.97,C167,San Antonio
+2024-01-17,Blender,Appliances,1,89.99,89.99,C168,San Diego
+2024-01-17,Office Desk,Furniture,1,449.99,449.99,C169,Dallas
+2024-01-17,HDMI Cable,Electronics,10,14.99,149.90,C170,San Jose
+2024-01-18,Toaster,Appliances,2,39.99,79.98,C171,Austin
+2024-01-18,Standing Lamp,Furniture,1,79.99,79.99,C172,Jacksonville
+2024-01-18,Keyboard,Electronics,2,119.99,239.98,C173,Fort Worth
+2024-01-18,Air Fryer,Appliances,1,129.99,129.99,C174,Columbus
+2024-01-18,Nightstand,Furniture,1,149.99,149.99,C175,Charlotte
+2024-01-18,Monitor,Electronics,1,349.99,349.99,C176,San Francisco
+2024-01-18,Coffee Grinder,Appliances,1,59.99,59.99,C177,Indianapolis
+2024-01-18,Office Cabinet,Furniture,1,279.99,279.99,C178,Austin
+2024-01-18,Webcam,Electronics,1,89.99,89.99,C179,Memphis
+2024-01-18,Dishwasher,Appliances,1,599.99,599.99,C180,Boston
+2024-01-19,Laptop,Electronics,1,999.99,999.99,C181,New York
+2024-01-19,Coffee Maker,Appliances,2,79.99,159.98,C182,Los Angeles
+2024-01-19,Desk Chair,Furniture,1,299.99,299.99,C183,Chicago
+2024-01-19,USB Cable,Electronics,5,9.99,49.95,C184,Houston
+2024-01-19,Microwave,Appliances,1,149.99,149.99,C185,Phoenix
+2024-01-19,Bookshelf,Furniture,1,199.99,199.99,C186,Philadelphia
+2024-01-19,Wireless Mouse,Electronics,3,29.99,89.97,C187,San Antonio
+2024-01-19,Blender,Appliances,1,89.99,89.99,C188,San Diego
+2024-01-19,Office Desk,Furniture,1,449.99,449.99,C189,Dallas
+2024-01-19,HDMI Cable,Electronics,10,14.99,149.90,C190,San Jose
+2024-01-20,Toaster,Appliances,2,39.99,79.98,C191,Austin
+2024-01-20,Standing Lamp,Furniture,1,79.99,79.99,C192,Jacksonville
+2024-01-20,Keyboard,Electronics,2,119.99,239.98,C193,Fort Worth
+2024-01-20,Air Fryer,Appliances,1,129.99,129.99,C194,Columbus
+2024-01-20,Nightstand,Furniture,1,149.99,149.99,C195,Charlotte
+2024-01-20,Monitor,Electronics,1,349.99,349.99,C196,San Francisco
+2024-01-20,Coffee Grinder,Appliances,1,59.99,59.99,C197,Indianapolis
+2024-01-20,Office Cabinet,Furniture,1,279.99,279.99,C198,Austin
+2024-01-20,Webcam,Electronics,1,89.99,89.99,C199,Memphis
+2024-01-20,Dishwasher,Appliances,1,599.99,599.99,C200,Boston
+2024-01-21,Laptop,Electronics,2,999.99,1999.98,C201,New York
+2024-01-21,Coffee Maker,Appliances,1,79.99,79.99,C202,Los Angeles
+2024-01-21,Desk Chair,Furniture,2,299.99,599.98,C203,Chicago
+2024-01-21,USB Cable,Electronics,3,9.99,29.97,C204,Houston
+2024-01-21,Microwave,Appliances,2,149.99,299.98,C205,Phoenix
+2024-01-21,Bookshelf,Furniture,1,199.99,199.99,C206,Philadelphia
+2024-01-21,Wireless Mouse,Electronics,2,29.99,59.98,C207,San Antonio
+2024-01-21,Blender,Appliances,1,89.99,89.99,C208,San Diego
+2024-01-21,Office Desk,Furniture,1,449.99,449.99,C209,Dallas
+2024-01-21,HDMI Cable,Electronics,5,14.99,74.95,C210,San Jose
+2024-01-22,Toaster,Appliances,1,39.99,39.99,C211,Austin
+2024-01-22,Standing Lamp,Furniture,2,79.99,159.98,C212,Jacksonville
+2024-01-22,Keyboard,Electronics,1,119.99,119.99,C213,Fort Worth
+2024-01-22,Air Fryer,Appliances,1,129.99,129.99,C214,Columbus
+2024-01-22,Nightstand,Furniture,1,149.99,149.99,C215,Charlotte
+2024-01-22,Monitor,Electronics,2,349.99,699.98,C216,San Francisco
+2024-01-22,Coffee Grinder,Appliances,1,59.99,59.99,C217,Indianapolis
+2024-01-22,Office Cabinet,Furniture,1,279.99,279.99,C218,Austin
+2024-01-22,Webcam,Electronics,3,89.99,269.97,C219,Memphis
+2024-01-22,Dishwasher,Appliances,1,599.99,599.99,C220,Boston
+2024-01-23,Laptop,Electronics,1,999.99,999.99,C221,New York
+2024-01-23,Coffee Maker,Appliances,2,79.99,159.98,C222,Los Angeles
+2024-01-23,Desk Chair,Furniture,1,299.99,299.99,C223,Chicago
+2024-01-23,USB Cable,Electronics,5,9.99,49.95,C224,Houston
+2024-01-23,Microwave,Appliances,1,149.99,149.99,C225,Phoenix
+2024-01-23,Bookshelf,Furniture,1,199.99,199.99,C226,Philadelphia
+2024-01-23,Wireless Mouse,Electronics,3,29.99,89.97,C227,San Antonio
+2024-01-23,Blender,Appliances,1,89.99,89.99,C228,San Diego
+2024-01-23,Office Desk,Furniture,1,449.99,449.99,C229,Dallas
+2024-01-23,HDMI Cable,Electronics,10,14.99,149.90,C230,San Jose
+2024-01-24,Toaster,Appliances,2,39.99,79.98,C231,Austin
+2024-01-24,Standing Lamp,Furniture,1,79.99,79.99,C232,Jacksonville
+2024-01-24,Keyboard,Electronics,2,119.99,239.98,C233,Fort Worth
+2024-01-24,Air Fryer,Appliances,1,129.99,129.99,C234,Columbus
+2024-01-24,Nightstand,Furniture,1,149.99,149.99,C235,Charlotte
+2024-01-24,Monitor,Electronics,1,349.99,349.99,C236,San Francisco
+2024-01-24,Coffee Grinder,Appliances,1,59.99,59.99,C237,Indianapolis
+2024-01-24,Office Cabinet,Furniture,1,279.99,279.99,C238,Austin
+2024-01-24,Webcam,Electronics,1,89.99,89.99,C239,Memphis
+2024-01-24,Dishwasher,Appliances,1,599.99,599.99,C240,Boston
+2024-01-25,Laptop,Electronics,1,999.99,999.99,C241,New York
+2024-01-25,Coffee Maker,Appliances,2,79.99,159.98,C242,Los Angeles
+2024-01-25,Desk Chair,Furniture,1,299.99,299.99,C243,Chicago
+2024-01-25,USB Cable,Electronics,5,9.99,49.95,C244,Houston
+2024-01-25,Microwave,Appliances,1,149.99,149.99,C245,Phoenix
+2024-01-25,Bookshelf,Furniture,1,199.99,199.99,C246,Philadelphia
+2024-01-25,Wireless Mouse,Electronics,3,29.99,89.97,C247,San Antonio
+2024-01-25,Blender,Appliances,1,89.99,89.99,C248,San Diego
+2024-01-25,Office Desk,Furniture,1,449.99,449.99,C249,Dallas
+2024-01-25,HDMI Cable,Electronics,10,14.99,149.90,C250,San Jose
+2024-01-26,Toaster,Appliances,2,39.99,79.98,C251,Austin
+2024-01-26,Standing Lamp,Furniture,1,79.99,79.99,C252,Jacksonville
+2024-01-26,Keyboard,Electronics,2,119.99,239.98,C253,Fort Worth
+2024-01-26,Air Fryer,Appliances,1,129.99,129.99,C254,Columbus
+2024-01-26,Nightstand,Furniture,1,149.99,149.99,C255,Charlotte
+2024-01-26,Monitor,Electronics,1,349.99,349.99,C256,San Francisco
+2024-01-26,Coffee Grinder,Appliances,1,59.99,59.99,C257,Indianapolis
+2024-01-26,Office Cabinet,Furniture,1,279.99,279.99,C258,Austin
+2024-01-26,Webcam,Electronics,1,89.99,89.99,C259,Memphis
+2024-01-26,Dishwasher,Appliances,1,599.99,599.99,C260,Boston
+2024-01-27,Laptop,Electronics,1,999.99,999.99,C261,New York
+2024-01-27,Coffee Maker,Appliances,2,79.99,159.98,C262,Los Angeles
+2024-01-27,Desk Chair,Furniture,1,299.99,299.99,C263,Chicago
+2024-01-27,USB Cable,Electronics,5,9.99,49.95,C264,Houston
+2024-01-27,Microwave,Appliances,1,149.99,149.99,C265,Phoenix
+2024-01-27,Bookshelf,Furniture,1,199.99,199.99,C266,Philadelphia
+2024-01-27,Wireless Mouse,Electronics,3,29.99,89.97,C267,San Antonio
+2024-01-27,Blender,Appliances,1,89.99,89.99,C268,San Diego
+2024-01-27,Office Desk,Furniture,1,449.99,449.99,C269,Dallas
+2024-01-27,HDMI Cable,Electronics,10,14.99,149.90,C270,San Jose
+2024-01-28,Toaster,Appliances,2,39.99,79.98,C271,Austin
+2024-01-28,Standing Lamp,Furniture,1,79.99,79.99,C272,Jacksonville
+2024-01-28,Keyboard,Electronics,2,119.99,239.98,C273,Fort Worth
+2024-01-28,Air Fryer,Appliances,1,129.99,129.99,C274,Columbus
+2024-01-28,Nightstand,Furniture,1,149.99,149.99,C275,Charlotte
+2024-01-28,Monitor,Electronics,1,349.99,349.99,C276,San Francisco
+2024-01-28,Coffee Grinder,Appliances,1,59.99,59.99,C277,Indianapolis
+2024-01-28,Office Cabinet,Furniture,1,279.99,279.99,C278,Austin
+2024-01-28,Webcam,Electronics,1,89.99,89.99,C279,Memphis
+2024-01-28,Dishwasher,Appliances,1,599.99,599.99,C280,Boston
+2024-01-29,Laptop,Electronics,1,999.99,999.99,C281,New York
+2024-01-29,Coffee Maker,Appliances,2,79.99,159.98,C282,Los Angeles
+2024-01-29,Desk Chair,Furniture,1,299.99,299.99,C283,Chicago
+2024-01-29,USB Cable,Electronics,5,9.99,49.95,C284,Houston
+2024-01-29,Microwave,Appliances,1,149.99,149.99,C285,Phoenix
+2024-01-29,Bookshelf,Furniture,1,199.99,199.99,C286,Philadelphia
+2024-01-29,Wireless Mouse,Electronics,3,29.99,89.97,C287,San Antonio
+2024-01-29,Blender,Appliances,1,89.99,89.99,C288,San Diego
+2024-01-29,Office Desk,Furniture,1,449.99,449.99,C289,Dallas
+2024-01-29,HDMI Cable,Electronics,10,14.99,149.90,C290,San Jose
+2024-01-30,Toaster,Appliances,2,39.99,79.98,C291,Austin
+2024-01-30,Standing Lamp,Furniture,1,79.99,79.99,C292,Jacksonville
+2024-01-30,Keyboard,Electronics,2,119.99,239.98,C293,Fort Worth
+2024-01-30,Air Fryer,Appliances,1,129.99,129.99,C294,Columbus
+2024-01-30,Nightstand,Furniture,1,149.99,149.99,C295,Charlotte
+2024-01-30,Monitor,Electronics,1,349.99,349.99,C296,San Francisco
+2024-01-30,Coffee Grinder,Appliances,1,59.99,59.99,C297,Indianapolis
+2024-01-30,Office Cabinet,Furniture,1,279.99,279.99,C298,Austin
+2024-01-30,Webcam,Electronics,1,89.99,89.99,C299,Memphis
+2024-01-30,Dishwasher,Appliances,1,599.99,599.99,C300,Boston
+2024-01-31,Laptop,Electronics,1,999.99,999.99,C301,New York
+2024-01-31,Coffee Maker,Appliances,2,79.99,159.98,C302,Los Angeles
+2024-01-31,Desk Chair,Furniture,1,299.99,299.99,C303,Chicago
+2024-01-31,USB Cable,Electronics,5,9.99,49.95,C304,Houston
+2024-01-31,Microwave,Appliances,1,149.99,149.99,C305,Phoenix
+2024-01-31,Bookshelf,Furniture,1,199.99,199.99,C306,Philadelphia
+2024-01-31,Wireless Mouse,Electronics,3,29.99,89.97,C307,San Antonio
+2024-01-31,Blender,Appliances,1,89.99,89.99,C308,San Diego
+2024-01-31,Office Desk,Furniture,1,449.99,449.99,C309,Dallas
+2024-01-31,HDMI Cable,Electronics,10,14.99,149.90,C310,San Jose
+2024-02-01,Toaster,Appliances,2,39.99,79.98,C311,Austin
+2024-02-01,Standing Lamp,Furniture,1,79.99,79.99,C312,Jacksonville
+2024-02-01,Keyboard,Electronics,2,119.99,239.98,C313,Fort Worth
+2024-02-01,Air Fryer,Appliances,1,129.99,129.99,C314,Columbus
+2024-02-01,Nightstand,Furniture,1,149.99,149.99,C315,Charlotte
+2024-02-01,Monitor,Electronics,1,349.99,349.99,C316,San Francisco
+2024-02-01,Coffee Grinder,Appliances,1,59.99,59.99,C317,Indianapolis
+2024-02-01,Office Cabinet,Furniture,1,279.99,279.99,C318,Austin
+2024-02-01,Webcam,Electronics,1,89.99,89.99,C319,Memphis
+2024-02-01,Dishwasher,Appliances,1,599.99,599.99,C320,Boston
+2024-02-02,Laptop,Electronics,1,999.99,999.99,C321,New York
+2024-02-02,Coffee Maker,Appliances,2,79.99,159.98,C322,Los Angeles
+2024-02-02,Desk Chair,Furniture,1,299.99,299.99,C323,Chicago
+2024-02-02,USB Cable,Electronics,5,9.99,49.95,C324,Houston
+2024-02-02,Microwave,Appliances,1,149.99,149.99,C325,Phoenix
+2024-02-02,Bookshelf,Furniture,1,199.99,199.99,C326,Philadelphia
+2024-02-02,Wireless Mouse,Electronics,3,29.99,89.97,C327,San Antonio
+2024-02-02,Blender,Appliances,1,89.99,89.99,C328,San Diego
+2024-02-02,Office Desk,Furniture,1,449.99,449.99,C329,Dallas
+2024-02-02,HDMI Cable,Electronics,10,14.99,149.90,C330,San Jose
+2024-02-03,Toaster,Appliances,2,39.99,79.98,C331,Austin
+2024-02-03,Standing Lamp,Furniture,1,79.99,79.99,C332,Jacksonville
+2024-02-03,Keyboard,Electronics,2,119.99,239.98,C333,Fort Worth
+2024-02-03,Air Fryer,Appliances,1,129.99,129.99,C334,Columbus
+2024-02-03,Nightstand,Furniture,1,149.99,149.99,C335,Charlotte
+2024-02-03,Monitor,Electronics,1,349.99,349.99,C336,San Francisco
+2024-02-03,Coffee Grinder,Appliances,1,59.99,59.99,C337,Indianapolis
+2024-02-03,Office Cabinet,Furniture,1,279.99,279.99,C338,Austin
+2024-02-03,Webcam,Electronics,1,89.99,89.99,C339,Memphis
+2024-02-03,Dishwasher,Appliances,1,599.99,599.99,C340,Boston
+2024-02-04,Laptop,Electronics,1,999.99,999.99,C341,New York
+2024-02-04,Coffee Maker,Appliances,2,79.99,159.98,C342,Los Angeles
+2024-02-04,Desk Chair,Furniture,1,299.99,299.99,C343,Chicago
+2024-02-04,USB Cable,Electronics,5,9.99,49.95,C344,Houston
+2024-02-04,Microwave,Appliances,1,149.99,149.99,C345,Phoenix
+2024-02-04,Bookshelf,Furniture,1,199.99,199.99,C346,Philadelphia
+2024-02-04,Wireless Mouse,Electronics,3,29.99,89.97,C347,San Antonio
+2024-02-04,Blender,Appliances,1,89.99,89.99,C348,San Diego
+2024-02-04,Office Desk,Furniture,1,449.99,449.99,C349,Dallas
+2024-02-04,HDMI Cable,Electronics,10,14.99,149.90,C350,San Jose
+2024-02-05,Toaster,Appliances,2,39.99,79.98,C351,Austin
+2024-02-05,Standing Lamp,Furniture,1,79.99,79.99,C352,Jacksonville
+2024-02-05,Keyboard,Electronics,2,119.99,239.98,C353,Fort Worth
+2024-02-05,Air Fryer,Appliances,1,129.99,129.99,C354,Columbus
+2024-02-05,Nightstand,Furniture,1,149.99,149.99,C355,Charlotte
+2024-02-05,Monitor,Electronics,1,349.99,349.99,C356,San Francisco
+2024-02-05,Coffee Grinder,Appliances,1,59.99,59.99,C357,Indianapolis
+2024-02-05,Office Cabinet,Furniture,1,279.99,279.99,C358,Austin
+2024-02-05,Webcam,Electronics,1,89.99,89.99,C359,Memphis
+2024-02-05,Dishwasher,Appliances,1,599.99,599.99,C360,Boston
+2024-02-06,Laptop,Electronics,1,999.99,999.99,C361,New York
+2024-02-06,Coffee Maker,Appliances,2,79.99,159.98,C362,Los Angeles
+2024-02-06,Desk Chair,Furniture,1,299.99,299.99,C363,Chicago
+2024-02-06,USB Cable,Electronics,5,9.99,49.95,C364,Houston
+2024-02-06,Microwave,Appliances,1,149.99,149.99,C365,Phoenix
+2024-02-06,Bookshelf,Furniture,1,199.99,199.99,C366,Philadelphia
+2024-02-06,Wireless Mouse,Electronics,3,29.99,89.97,C367,San Antonio
+2024-02-06,Blender,Appliances,1,89.99,89.99,C368,San Diego
+2024-02-06,Office Desk,Furniture,1,449.99,449.99,C369,Dallas
+2024-02-06,HDMI Cable,Electronics,10,14.99,149.90,C370,San Jose
+2024-02-07,Toaster,Appliances,2,39.99,79.98,C371,Austin
+2024-02-07,Standing Lamp,Furniture,1,79.99,79.99,C372,Jacksonville
+2024-02-07,Keyboard,Electronics,2,119.99,239.98,C373,Fort Worth
+2024-02-07,Air Fryer,Appliances,1,129.99,129.99,C374,Columbus
+2024-02-07,Nightstand,Furniture,1,149.99,149.99,C375,Charlotte
+2024-02-07,Monitor,Electronics,1,349.99,349.99,C376,San Francisco
+2024-02-07,Coffee Grinder,Appliances,1,59.99,59.99,C377,Indianapolis
+2024-02-07,Office Cabinet,Furniture,1,279.99,279.99,C378,Austin
+2024-02-07,Webcam,Electronics,1,89.99,89.99,C379,Memphis
+2024-02-07,Dishwasher,Appliances,1,599.99,599.99,C380,Boston
+2024-02-08,Laptop,Electronics,1,999.99,999.99,C381,New York
+2024-02-08,Coffee Maker,Appliances,2,79.99,159.98,C382,Los Angeles
+2024-02-08,Desk Chair,Furniture,1,299.99,299.99,C383,Chicago
+2024-02-08,USB Cable,Electronics,5,9.99,49.95,C384,Houston
+2024-02-08,Microwave,Appliances,1,149.99,149.99,C385,Phoenix
+2024-02-08,Bookshelf,Furniture,1,199.99,199.99,C386,Philadelphia
+2024-02-08,Wireless Mouse,Electronics,3,29.99,89.97,C387,San Antonio
+2024-02-08,Blender,Appliances,1,89.99,89.99,C388,San Diego
+2024-02-08,Office Desk,Furniture,1,449.99,449.99,C389,Dallas
+2024-02-08,HDMI Cable,Electronics,10,14.99,149.90,C390,San Jose
+2024-02-09,Toaster,Appliances,2,39.99,79.98,C391,Austin
+2024-02-09,Standing Lamp,Furniture,1,79.99,79.99,C392,Jacksonville
+2024-02-09,Keyboard,Electronics,2,119.99,239.98,C393,Fort Worth
+2024-02-09,Air Fryer,Appliances,1,129.99,129.99,C394,Columbus
+2024-02-09,Nightstand,Furniture,1,149.99,149.99,C395,Charlotte
+2024-02-09,Monitor,Electronics,1,349.99,349.99,C396,San Francisco
+2024-02-09,Coffee Grinder,Appliances,1,59.99,59.99,C397,Indianapolis
+2024-02-09,Office Cabinet,Furniture,1,279.99,279.99,C398,Austin
+2024-02-09,Webcam,Electronics,1,89.99,89.99,C399,Memphis
+2024-02-09,Dishwasher,Appliances,1,599.99,599.99,C400,Boston
+2024-02-10,Laptop,Electronics,1,999.99,999.99,C401,New York
+2024-02-10,Coffee Maker,Appliances,2,79.99,159.98,C402,Los Angeles
+2024-02-10,Desk Chair,Furniture,1,299.99,299.99,C403,Chicago
+2024-02-10,USB Cable,Electronics,5,9.99,49.95,C404,Houston
+2024-02-10,Microwave,Appliances,1,149.99,149.99,C405,Phoenix
+2024-02-10,Bookshelf,Furniture,1,199.99,199.99,C406,Philadelphia
+2024-02-10,Wireless Mouse,Electronics,3,29.99,89.97,C407,San Antonio
+2024-02-10,Blender,Appliances,1,89.99,89.99,C408,San Diego
+2024-02-10,Office Desk,Furniture,1,449.99,449.99,C409,Dallas
+2024-02-10,HDMI Cable,Electronics,10,14.99,149.90,C410,San Jose
+2024-02-11,Toaster,Appliances,2,39.99,79.98,C411,Austin
+2024-02-11,Standing Lamp,Furniture,1,79.99,79.99,C412,Jacksonville
+2024-02-11,Keyboard,Electronics,2,119.99,239.98,C413,Fort Worth
+2024-02-11,Air Fryer,Appliances,1,129.99,129.99,C414,Columbus
+2024-02-11,Nightstand,Furniture,1,149.99,149.99,C415,Charlotte
+2024-02-11,Monitor,Electronics,1,349.99,349.99,C416,San Francisco
+2024-02-11,Coffee Grinder,Appliances,1,59.99,59.99,C417,Indianapolis
+2024-02-11,Office Cabinet,Furniture,1,279.99,279.99,C418,Austin
+2024-02-11,Webcam,Electronics,1,89.99,89.99,C419,Memphis
+2024-02-11,Dishwasher,Appliances,1,599.99,599.99,C420,Boston
+2024-02-12,Laptop,Electronics,1,999.99,999.99,C421,New York
+2024-02-12,Coffee Maker,Appliances,2,79.99,159.98,C422,Los Angeles
+2024-02-12,Desk Chair,Furniture,1,299.99,299.99,C423,Chicago
+2024-02-12,USB Cable,Electronics,5,9.99,49.95,C424,Houston
+2024-02-12,Microwave,Appliances,1,149.99,149.99,C425,Phoenix
+2024-02-12,Bookshelf,Furniture,1,199.99,199.99,C426,Philadelphia
+2024-02-12,Wireless Mouse,Electronics,3,29.99,89.97,C427,San Antonio
+2024-02-12,Blender,Appliances,1,89.99,89.99,C428,San Diego
+2024-02-12,Office Desk,Furniture,1,449.99,449.99,C429,Dallas
+2024-02-12,HDMI Cable,Electronics,10,14.99,149.90,C430,San Jose
+2024-02-13,Toaster,Appliances,2,39.99,79.98,C431,Austin
+2024-02-13,Standing Lamp,Furniture,1,79.99,79.99,C432,Jacksonville
+2024-02-13,Keyboard,Electronics,2,119.99,239.98,C433,Fort Worth
+2024-02-13,Air Fryer,Appliances,1,129.99,129.99,C434,Columbus
+2024-02-13,Nightstand,Furniture,1,149.99,149.99,C435,Charlotte
+2024-02-13,Monitor,Electronics,1,349.99,349.99,C436,San Francisco
+2024-02-13,Coffee Grinder,Appliances,1,59.99,59.99,C437,Indianapolis
+2024-02-13,Office Cabinet,Furniture,1,279.99,279.99,C438,Austin
+2024-02-13,Webcam,Electronics,1,89.99,89.99,C439,Memphis
+2024-02-13,Dishwasher,Appliances,1,599.99,599.99,C440,Boston
+2024-02-14,Laptop,Electronics,1,999.99,999.99,C441,New York
+2024-02-14,Coffee Maker,Appliances,2,79.99,159.98,C442,Los Angeles
+2024-02-14,Desk Chair,Furniture,1,299.99,299.99,C443,Chicago
+2024-02-14,USB Cable,Electronics,5,9.99,49.95,C444,Houston
+2024-02-14,Microwave,Appliances,1,149.99,149.99,C445,Phoenix
+2024-02-14,Bookshelf,Furniture,1,199.99,199.99,C446,Philadelphia
+2024-02-14,Wireless Mouse,Electronics,3,29.99,89.97,C447,San Antonio
+2024-02-14,Blender,Appliances,1,89.99,89.99,C448,San Diego
+2024-02-14,Office Desk,Furniture,1,449.99,449.99,C449,Dallas
+2024-02-14,HDMI Cable,Electronics,10,14.99,149.90,C450,San Jose
+2024-02-15,Toaster,Appliances,2,39.99,79.98,C451,Austin
+2024-02-15,Standing Lamp,Furniture,1,79.99,79.99,C452,Jacksonville
+2024-02-15,Keyboard,Electronics,2,119.99,239.98,C453,Fort Worth
+2024-02-15,Air Fryer,Appliances,1,129.99,129.99,C454,Columbus
+2024-02-15,Nightstand,Furniture,1,149.99,149.99,C455,Charlotte
+2024-02-15,Monitor,Electronics,1,349.99,349.99,C456,San Francisco
+2024-02-15,Coffee Grinder,Appliances,1,59.99,59.99,C457,Indianapolis
+2024-02-15,Office Cabinet,Furniture,1,279.99,279.99,C458,Austin
+2024-02-15,Webcam,Electronics,1,89.99,89.99,C459,Memphis
+2024-02-15,Dishwasher,Appliances,1,599.99,599.99,C460,Boston
+2024-02-16,Laptop,Electronics,1,999.99,999.99,C461,New York
+2024-02-16,Coffee Maker,Appliances,2,79.99,159.98,C462,Los Angeles
+2024-02-16,Desk Chair,Furniture,1,299.99,299.99,C463,Chicago
+2024-02-16,USB Cable,Electronics,5,9.99,49.95,C464,Houston
+2024-02-16,Microwave,Appliances,1,149.99,149.99,C465,Phoenix
+2024-02-16,Bookshelf,Furniture,1,199.99,199.99,C466,Philadelphia
+2024-02-16,Wireless Mouse,Electronics,3,29.99,89.97,C467,San Antonio
+2024-02-16,Blender,Appliances,1,89.99,89.99,C468,San Diego
+2024-02-16,Office Desk,Furniture,1,449.99,449.99,C469,Dallas
+2024-02-16,HDMI Cable,Electronics,10,14.99,149.90,C470,San Jose
+2024-02-17,Toaster,Appliances,2,39.99,79.98,C471,Austin
+2024-02-17,Standing Lamp,Furniture,1,79.99,79.99,C472,Jacksonville
+2024-02-17,Keyboard,Electronics,2,119.99,239.98,C473,Fort Worth
+2024-02-17,Air Fryer,Appliances,1,129.99,129.99,C474,Columbus
+2024-02-17,Nightstand,Furniture,1,149.99,149.99,C475,Charlotte
+2024-02-17,Monitor,Electronics,1,349.99,349.99,C476,San Francisco
+2024-02-17,Coffee Grinder,Appliances,1,59.99,59.99,C477,Indianapolis
+2024-02-17,Office Cabinet,Furniture,1,279.99,279.99,C478,Austin
+2024-02-17,Webcam,Electronics,1,89.99,89.99,C479,Memphis
+2024-02-17,Dishwasher,Appliances,1,599.99,599.99,C480,Boston
+2024-02-18,Laptop,Electronics,1,999.99,999.99,C481,New York
+2024-02-18,Coffee Maker,Appliances,2,79.99,159.98,C482,Los Angeles
+2024-02-18,Desk Chair,Furniture,1,299.99,299.99,C483,Chicago
+2024-02-18,USB Cable,Electronics,5,9.99,49.95,C484,Houston
+2024-02-18,Microwave,Appliances,1,149.99,149.99,C485,Phoenix
+2024-02-18,Bookshelf,Furniture,1,199.99,199.99,C486,Philadelphia
+2024-02-18,Wireless Mouse,Electronics,3,29.99,89.97,C487,San Antonio
+2024-02-18,Blender,Appliances,1,89.99,89.99,C488,San Diego
+2024-02-18,Office Desk,Furniture,1,449.99,449.99,C489,Dallas
+2024-02-18,HDMI Cable,Electronics,10,14.99,149.90,C490,San Jose
+2024-02-19,Toaster,Appliances,2,39.99,79.98,C491,Austin
+2024-02-19,Standing Lamp,Furniture,1,79.99,79.99,C492,Jacksonville
+2024-02-19,Keyboard,Electronics,2,119.99,239.98,C493,Fort Worth
+2024-02-19,Air Fryer,Appliances,1,129.99,129.99,C494,Columbus
+2024-02-19,Nightstand,Furniture,1,149.99,149.99,C495,Charlotte
+2024-02-19,Monitor,Electronics,1,349.99,349.99,C496,San Francisco
+2024-02-19,Coffee Grinder,Appliances,1,59.99,59.99,C497,Indianapolis
+2024-02-19,Office Cabinet,Furniture,1,279.99,279.99,C498,Austin
+2024-02-19,Webcam,Electronics,1,89.99,89.99,C499,Memphis
+2024-02-19,Dishwasher,Appliances,1,599.99,599.99,C500,Boston
+2024-02-20,Laptop,Electronics,1,999.99,999.99,C501,New York
+2024-02-20,Coffee Maker,Appliances,2,79.99,159.98,C502,Los Angeles
+2024-02-20,Desk Chair,Furniture,1,299.99,299.99,C503,Chicago
+2024-02-20,USB Cable,Electronics,5,9.99,49.95,C504,Houston
+2024-02-20,Microwave,Appliances,1,149.99,149.99,C505,Phoenix
+2024-02-20,Bookshelf,Furniture,1,199.99,199.99,C506,Philadelphia
+2024-02-20,Wireless Mouse,Electronics,3,29.99,89.97,C507,San Antonio
+2024-02-20,Blender,Appliances,1,89.99,89.99,C508,San Diego
+2024-02-20,Office Desk,Furniture,1,449.99,449.99,C509,Dallas
+2024-02-20,HDMI Cable,Electronics,10,14.99,149.90,C510,San Jose
+2024-02-21,Toaster,Appliances,2,39.99,79.98,C511,Austin
+2024-02-21,Standing Lamp,Furniture,1,79.99,79.99,C512,Jacksonville
+2024-02-21,Keyboard,Electronics,2,119.99,239.98,C513,Fort Worth
+2024-02-21,Air Fryer,Appliances,1,129.99,129.99,C514,Columbus
+2024-02-21,Nightstand,Furniture,1,149.99,149.99,C515,Charlotte
+2024-02-21,Monitor,Electronics,1,349.99,349.99,C516,San Francisco
+2024-02-21,Coffee Grinder,Appliances,1,59.99,59.99,C517,Indianapolis
+2024-02-21,Office Cabinet,Furniture,1,279.99,279.99,C518,Austin
+2024-02-21,Webcam,Electronics,1,89.99,89.99,C519,Memphis
+2024-02-21,Dishwasher,Appliances,1,599.99,599.99,C520,Boston
+2024-02-22,Laptop,Electronics,1,999.99,999.99,C521,New York
+2024-02-22,Coffee Maker,Appliances,2,79.99,159.98,C522,Los Angeles
+2024-02-22,Desk Chair,Furniture,1,299.99,299.99,C523,Chicago
+2024-02-22,USB Cable,Electronics,5,9.99,49.95,C524,Houston
+2024-02-22,Microwave,Appliances,1,149.99,149.99,C525,Phoenix
+2024-02-22,Bookshelf,Furniture,1,199.99,199.99,C526,Philadelphia
+2024-02-22,Wireless Mouse,Electronics,3,29.99,89.97,C527,San Antonio
+2024-02-22,Blender,Appliances,1,89.99,89.99,C528,San Diego
+2024-02-22,Office Desk,Furniture,1,449.99,449.99,C529,Dallas
+2024-02-22,HDMI Cable,Electronics,10,14.99,149.90,C530,San Jose
+2024-02-23,Toaster,Appliances,2,39.99,79.98,C531,Austin
+2024-02-23,Standing Lamp,Furniture,1,79.99,79.99,C532,Jacksonville
+2024-02-23,Keyboard,Electronics,2,119.99,239.98,C533,Fort Worth
+2024-02-23,Air Fryer,Appliances,1,129.99,129.99,C534,Columbus
+2024-02-23,Nightstand,Furniture,1,149.99,149.99,C535,Charlotte
+2024-02-23,Monitor,Electronics,1,349.99,349.99,C536,San Francisco
+2024-02-23,Coffee Grinder,Appliances,1,59.99,59.99,C537,Indianapolis
+2024-02-23,Office Cabinet,Furniture,1,279.99,279.99,C538,Austin
+2024-02-23,Webcam,Electronics,1,89.99,89.99,C539,Memphis
+2024-02-23,Dishwasher,Appliances,1,599.99,599.99,C540,Boston
+2024-02-24,Laptop,Electronics,1,999.99,999.99,C541,New York
+2024-02-24,Coffee Maker,Appliances,2,79.99,159.98,C542,Los Angeles
+2024-02-24,Desk Chair,Furniture,1,299.99,299.99,C543,Chicago
+2024-02-24,USB Cable,Electronics,5,9.99,49.95,C544,Houston
+2024-02-24,Microwave,Appliances,1,149.99,149.99,C545,Phoenix
+2024-02-24,Bookshelf,Furniture,1,199.99,199.99,C546,Philadelphia
+2024-02-24,Wireless Mouse,Electronics,3,29.99,89.97,C547,San Antonio
+2024-02-24,Blender,Appliances,1,89.99,89.99,C548,San Diego
+2024-02-24,Office Desk,Furniture,1,449.99,449.99,C549,Dallas
+2024-02-24,HDMI Cable,Electronics,10,14.99,149.90,C550,San Jose
+2024-02-25,Toaster,Appliances,2,39.99,79.98,C551,Austin
+2024-02-25,Standing Lamp,Furniture,1,79.99,79.99,C552,Jacksonville
+2024-02-25,Keyboard,Electronics,2,119.99,239.98,C553,Fort Worth
+2024-02-25,Air Fryer,Appliances,1,129.99,129.99,C554,Columbus
+2024-02-25,Nightstand,Furniture,1,149.99,149.99,C555,Charlotte
+2024-02-25,Monitor,Electronics,1,349.99,349.99,C556,San Francisco
+2024-02-25,Coffee Grinder,Appliances,1,59.99,59.99,C557,Indianapolis
+2024-02-25,Office Cabinet,Furniture,1,279.99,279.99,C558,Austin
+2024-02-25,Webcam,Electronics,1,89.99,89.99,C559,Memphis
+2024-02-25,Dishwasher,Appliances,1,599.99,599.99,C560,Boston
+2024-02-26,Laptop,Electronics,1,999.99,999.99,C561,New York
+2024-02-26,Coffee Maker,Appliances,2,79.99,159.98,C562,Los Angeles
+2024-02-26,Desk Chair,Furniture,1,299.99,299.99,C563,Chicago
+2024-02-26,USB Cable,Electronics,5,9.99,49.95,C564,Houston
+2024-02-26,Microwave,Appliances,1,149.99,149.99,C565,Phoenix
+2024-02-26,Bookshelf,Furniture,1,199.99,199.99,C566,Philadelphia
+2024-02-26,Wireless Mouse,Electronics,3,29.99,89.97,C567,San Antonio
+2024-02-26,Blender,Appliances,1,89.99,89.99,C568,San Diego
+2024-02-26,Office Desk,Furniture,1,449.99,449.99,C569,Dallas
+2024-02-26,HDMI Cable,Electronics,10,14.99,149.90,C570,San Jose
+2024-02-27,Toaster,Appliances,2,39.99,79.98,C571,Austin
+2024-02-27,Standing Lamp,Furniture,1,79.99,79.99,C572,Jacksonville
+2024-02-27,Keyboard,Electronics,2,119.99,239.98,C573,Fort Worth
+2024-02-27,Air Fryer,Appliances,1,129.99,129.99,C574,Columbus
+2024-02-27,Nightstand,Furniture,1,149.99,149.99,C575,Charlotte
+2024-02-27,Monitor,Electronics,1,349.99,349.99,C576,San Francisco
+2024-02-27,Coffee Grinder,Appliances,1,59.99,59.99,C577,Indianapolis
+2024-02-27,Office Cabinet,Furniture,1,279.99,279.99,C578,Austin
+2024-02-27,Webcam,Electronics,1,89.99,89.99,C579,Memphis
+2024-02-27,Dishwasher,Appliances,1,599.99,599.99,C580,Boston
+2024-02-28,Laptop,Electronics,1,999.99,999.99,C581,New York
+2024-02-28,Coffee Maker,Appliances,2,79.99,159.98,C582,Los Angeles
+2024-02-28,Desk Chair,Furniture,1,299.99,299.99,C583,Chicago
+2024-02-28,USB Cable,Electronics,5,9.99,49.95,C584,Houston
+2024-02-28,Microwave,Appliances,1,149.99,149.99,C585,Phoenix
+2024-02-28,Bookshelf,Furniture,1,199.99,199.99,C586,Philadelphia
+2024-02-28,Wireless Mouse,Electronics,3,29.99,89.97,C587,San Antonio
+2024-02-28,Blender,Appliances,1,89.99,89.99,C588,San Diego
+2024-02-28,Office Desk,Furniture,1,449.99,449.99,C589,Dallas
+2024-02-28,HDMI Cable,Electronics,10,14.99,149.90,C590,San Jose
+2024-02-29,Toaster,Appliances,2,39.99,79.98,C591,Austin
+2024-02-29,Standing Lamp,Furniture,1,79.99,79.99,C592,Jacksonville
+2024-02-29,Keyboard,Electronics,2,119.99,239.98,C593,Fort Worth
+2024-02-29,Air Fryer,Appliances,1,129.99,129.99,C594,Columbus
+2024-02-29,Nightstand,Furniture,1,149.99,149.99,C595,Charlotte
+2024-02-29,Monitor,Electronics,1,349.99,349.99,C596,San Francisco
+2024-02-29,Coffee Grinder,Appliances,1,59.99,59.99,C597,Indianapolis
+2024-02-29,Office Cabinet,Furniture,1,279.99,279.99,C598,Austin
+2024-02-29,Webcam,Electronics,1,89.99,89.99,C599,Memphis
+2024-02-29,Dishwasher,Appliances,1,599.99,599.99,C600,Boston
+2024-03-01,Laptop,Electronics,1,999.99,999.99,C601,New York
+2024-03-01,Coffee Maker,Appliances,2,79.99,159.98,C602,Los Angeles
+2024-03-01,Desk Chair,Furniture,1,299.99,299.99,C603,Chicago
+2024-03-01,USB Cable,Electronics,5,9.99,49.95,C604,Houston
+2024-03-01,Microwave,Appliances,1,149.99,149.99,C605,Phoenix
+2024-03-01,Bookshelf,Furniture,1,199.99,199.99,C606,Philadelphia
+2024-03-01,Wireless Mouse,Electronics,3,29.99,89.97,C607,San Antonio
+2024-03-01,Blender,Appliances,1,89.99,89.99,C608,San Diego
+2024-03-01,Office Desk,Furniture,1,449.99,449.99,C609,Dallas
+2024-03-01,HDMI Cable,Electronics,10,14.99,149.90,C610,San Jose
+2024-03-02,Toaster,Appliances,2,39.99,79.98,C611,Austin
+2024-03-02,Standing Lamp,Furniture,1,79.99,79.99,C612,Jacksonville
+2024-03-02,Keyboard,Electronics,2,119.99,239.98,C613,Fort Worth
+2024-03-02,Air Fryer,Appliances,1,129.99,129.99,C614,Columbus
+2024-03-02,Nightstand,Furniture,1,149.99,149.99,C615,Charlotte
+2024-03-02,Monitor,Electronics,1,349.99,349.99,C616,San Francisco
+2024-03-02,Coffee Grinder,Appliances,1,59.99,59.99,C617,Indianapolis
+2024-03-02,Office Cabinet,Furniture,1,279.99,279.99,C618,Austin
+2024-03-02,Webcam,Electronics,1,89.99,89.99,C619,Memphis
+2024-03-02,Dishwasher,Appliances,1,599.99,599.99,C620,Boston
+2024-03-03,Laptop,Electronics,1,999.99,999.99,C621,New York
+2024-03-03,Coffee Maker,Appliances,2,79.99,159.98,C622,Los Angeles
+2024-03-03,Desk Chair,Furniture,1,299.99,299.99,C623,Chicago
+2024-03-03,USB Cable,Electronics,5,9.99,49.95,C624,Houston
+2024-03-03,Microwave,Appliances,1,149.99,149.99,C625,Phoenix
+2024-03-03,Bookshelf,Furniture,1,199.99,199.99,C626,Philadelphia
+2024-03-03,Wireless Mouse,Electronics,3,29.99,89.97,C627,San Antonio
+2024-03-03,Blender,Appliances,1,89.99,89.99,C628,San Diego
+2024-03-03,Office Desk,Furniture,1,449.99,449.99,C629,Dallas
+2024-03-03,HDMI Cable,Electronics,10,14.99,149.90,C630,San Jose
+2024-03-04,Toaster,Appliances,2,39.99,79.98,C631,Austin
+2024-03-04,Standing Lamp,Furniture,1,79.99,79.99,C632,Jacksonville
+2024-03-04,Keyboard,Electronics,2,119.99,239.98,C633,Fort Worth
+2024-03-04,Air Fryer,Appliances,1,129.99,129.99,C634,Columbus
+2024-03-04,Nightstand,Furniture,1,149.99,149.99,C635,Charlotte
+2024-03-04,Monitor,Electronics,1,349.99,349.99,C636,San Francisco
+2024-03-04,Coffee Grinder,Appliances,1,59.99,59.99,C637,Indianapolis
+2024-03-04,Office Cabinet,Furniture,1,279.99,279.99,C638,Austin
+2024-03-04,Webcam,Electronics,1,89.99,89.99,C639,Memphis
+2024-03-04,Dishwasher,Appliances,1,599.99,599.99,C640,Boston
+2024-03-05,Laptop,Electronics,1,999.99,999.99,C641,New York
+2024-03-05,Coffee Maker,Appliances,2,79.99,159.98,C642,Los Angeles
+2024-03-05,Desk Chair,Furniture,1,299.99,299.99,C643,Chicago
+2024-03-05,USB Cable,Electronics,5,9.99,49.95,C644,Houston
+2024-03-05,Microwave,Appliances,1,149.99,149.99,C645,Phoenix
+2024-03-05,Bookshelf,Furniture,1,199.99,199.99,C646,Philadelphia
+2024-03-05,Wireless Mouse,Electronics,3,29.99,89.97,C647,San Antonio
+2024-03-05,Blender,Appliances,1,89.99,89.99,C648,San Diego
+2024-03-05,Office Desk,Furniture,1,449.99,449.99,C649,Dallas
+2024-03-05,HDMI Cable,Electronics,10,14.99,149.90,C650,San Jose
+2024-03-06,Toaster,Appliances,2,39.99,79.98,C651,Austin
+2024-03-06,Standing Lamp,Furniture,1,79.99,79.99,C652,Jacksonville
+2024-03-06,Keyboard,Electronics,2,119.99,239.98,C653,Fort Worth
+2024-03-06,Air Fryer,Appliances,1,129.99,129.99,C654,Columbus
+2024-03-06,Nightstand,Furniture,1,149.99,149.99,C655,Charlotte
+2024-03-06,Monitor,Electronics,1,349.99,349.99,C656,San Francisco
+2024-03-06,Coffee Grinder,Appliances,1,59.99,59.99,C657,Indianapolis
+2024-03-06,Office Cabinet,Furniture,1,279.99,279.99,C658,Austin
+2024-03-06,Webcam,Electronics,1,89.99,89.99,C659,Memphis
+2024-03-06,Dishwasher,Appliances,1,599.99,599.99,C660,Boston
+2024-03-07,Laptop,Electronics,1,999.99,999.99,C661,New York
+2024-03-07,Coffee Maker,Appliances,2,79.99,159.98,C662,Los Angeles
+2024-03-07,Desk Chair,Furniture,1,299.99,299.99,C663,Chicago
+2024-03-07,USB Cable,Electronics,5,9.99,49.95,C664,Houston
+2024-03-07,Microwave,Appliances,1,149.99,149.99,C665,Phoenix
+2024-03-07,Bookshelf,Furniture,1,199.99,199.99,C666,Philadelphia
+2024-03-07,Wireless Mouse,Electronics,3,29.99,89.97,C667,San Antonio
+2024-03-07,Blender,Appliances,1,89.99,89.99,C668,San Diego
+2024-03-07,Office Desk,Furniture,1,449.99,449.99,C669,Dallas
+2024-03-07,HDMI Cable,Electronics,10,14.99,149.90,C670,San Jose
+2024-03-08,Toaster,Appliances,2,39.99,79.98,C671,Austin
+2024-03-08,Standing Lamp,Furniture,1,79.99,79.99,C672,Jacksonville
+2024-03-08,Keyboard,Electronics,2,119.99,239.98,C673,Fort Worth
+2024-03-08,Air Fryer,Appliances,1,129.99,129.99,C674,Columbus
+2024-03-08,Nightstand,Furniture,1,149.99,149.99,C675,Charlotte
+2024-03-08,Monitor,Electronics,1,349.99,349.99,C676,San Francisco
+2024-03-08,Coffee Grinder,Appliances,1,59.99,59.99,C677,Indianapolis
+2024-03-08,Office Cabinet,Furniture,1,279.99,279.99,C678,Austin
+2024-03-08,Webcam,Electronics,1,89.99,89.99,C679,Memphis
+2024-03-08,Dishwasher,Appliances,1,599.99,599.99,C680,Boston
+2024-03-09,Laptop,Electronics,1,999.99,999.99,C681,New York
+2024-03-09,Coffee Maker,Appliances,2,79.99,159.98,C682,Los Angeles
+2024-03-09,Desk Chair,Furniture,1,299.99,299.99,C683,Chicago
+2024-03-09,USB Cable,Electronics,5,9.99,49.95,C684,Houston
+2024-03-09,Microwave,Appliances,1,149.99,149.99,C685,Phoenix
+2024-03-09,Bookshelf,Furniture,1,199.99,199.99,C686,Philadelphia
+2024-03-09,Wireless Mouse,Electronics,3,29.99,89.97,C687,San Antonio
+2024-03-09,Blender,Appliances,1,89.99,89.99,C688,San Diego
+2024-03-09,Office Desk,Furniture,1,449.99,449.99,C689,Dallas
+2024-03-09,HDMI Cable,Electronics,10,14.99,149.90,C690,San Jose
+2024-03-10,Toaster,Appliances,2,39.99,79.98,C691,Austin
+2024-03-10,Standing Lamp,Furniture,1,79.99,79.99,C692,Jacksonville
+2024-03-10,Keyboard,Electronics,2,119.99,239.98,C693,Fort Worth
+2024-03-10,Air Fryer,Appliances,1,129.99,129.99,C694,Columbus
+2024-03-10,Nightstand,Furniture,1,149.99,149.99,C695,Charlotte
+2024-03-10,Monitor,Electronics,1,349.99,349.99,C696,San Francisco
+2024-03-10,Coffee Grinder,Appliances,1,59.99,59.99,C697,Indianapolis
+2024-03-10,Office Cabinet,Furniture,1,279.99,279.99,C698,Austin
+2024-03-10,Webcam,Electronics,1,89.99,89.99,C699,Memphis
+2024-03-10,Dishwasher,Appliances,1,599.99,599.99,C700,Boston
+2024-03-11,Laptop,Electronics,1,999.99,999.99,C701,New York
+2024-03-11,Coffee Maker,Appliances,2,79.99,159.98,C702,Los Angeles
+2024-03-11,Desk Chair,Furniture,1,299.99,299.99,C703,Chicago
+2024-03-11,USB Cable,Electronics,5,9.99,49.95,C704,Houston
+2024-03-11,Microwave,Appliances,1,149.99,149.99,C705,Phoenix
+2024-03-11,Bookshelf,Furniture,1,199.99,199.99,C706,Philadelphia
+2024-03-11,Wireless Mouse,Electronics,3,29.99,89.97,C707,San Antonio
+2024-03-11,Blender,Appliances,1,89.99,89.99,C708,San Diego
+2024-03-11,Office Desk,Furniture,1,449.99,449.99,C709,Dallas
+2024-03-11,HDMI Cable,Electronics,10,14.99,149.90,C710,San Jose
+2024-03-12,Toaster,Appliances,2,39.99,79.98,C711,Austin
+2024-03-12,Standing Lamp,Furniture,1,79.99,79.99,C712,Jacksonville
+2024-03-12,Keyboard,Electronics,2,119.99,239.98,C713,Fort Worth
+2024-03-12,Air Fryer,Appliances,1,129.99,129.99,C714,Columbus
+2024-03-12,Nightstand,Furniture,1,149.99,149.99,C715,Charlotte
+2024-03-12,Monitor,Electronics,1,349.99,349.99,C716,San Francisco
+2024-03-12,Coffee Grinder,Appliances,1,59.99,59.99,C717,Indianapolis
+2024-03-12,Office Cabinet,Furniture,1,279.99,279.99,C718,Austin
+2024-03-12,Webcam,Electronics,1,89.99,89.99,C719,Memphis
+2024-03-12,Dishwasher,Appliances,1,599.99,599.99,C720,Boston
+2024-03-13,Laptop,Electronics,1,999.99,999.99,C721,New York
+2024-03-13,Coffee Maker,Appliances,2,79.99,159.98,C722,Los Angeles
+2024-03-13,Desk Chair,Furniture,1,299.99,299.99,C723,Chicago
+2024-03-13,USB Cable,Electronics,5,9.99,49.95,C724,Houston
+2024-03-13,Microwave,Appliances,1,149.99,149.99,C725,Phoenix
+2024-03-13,Bookshelf,Furniture,1,199.99,199.99,C726,Philadelphia
+2024-03-13,Wireless Mouse,Electronics,3,29.99,89.97,C727,San Antonio
+2024-03-13,Blender,Appliances,1,89.99,89.99,C728,San Diego
+2024-03-13,Office Desk,Furniture,1,449.99,449.99,C729,Dallas
+2024-03-13,HDMI Cable,Electronics,10,14.99,149.90,C730,San Jose
+2024-03-14,Toaster,Appliances,2,39.99,79.98,C731,Austin
+2024-03-14,Standing Lamp,Furniture,1,79.99,79.99,C732,Jacksonville
+2024-03-14,Keyboard,Electronics,2,119.99,239.98,C733,Fort Worth
+2024-03-14,Air Fryer,Appliances,1,129.99,129.99,C734,Columbus
+2024-03-14,Nightstand,Furniture,1,149.99,149.99,C735,Charlotte
+2024-03-14,Monitor,Electronics,1,349.99,349.99,C736,San Francisco
+2024-03-14,Coffee Grinder,Appliances,1,59.99,59.99,C737,Indianapolis
+2024-03-14,Office Cabinet,Furniture,1,279.99,279.99,C738,Austin
+2024-03-14,Webcam,Electronics,1,89.99,89.99,C739,Memphis
+2024-03-14,Dishwasher,Appliances,1,599.99,599.99,C740,Boston
+2024-03-15,Laptop,Electronics,1,999.99,999.99,C741,New York
+2024-03-15,Coffee Maker,Appliances,2,79.99,159.98,C742,Los Angeles
+2024-03-15,Desk Chair,Furniture,1,299.99,299.99,C743,Chicago
+2024-03-15,USB Cable,Electronics,5,9.99,49.95,C744,Houston
+2024-03-15,Microwave,Appliances,1,149.99,149.99,C745,Phoenix
+2024-03-15,Bookshelf,Furniture,1,199.99,199.99,C746,Philadelphia
+2024-03-15,Wireless Mouse,Electronics,3,29.99,89.97,C747,San Antonio
+2024-03-15,Blender,Appliances,1,89.99,89.99,C748,San Diego
+2024-03-15,Office Desk,Furniture,1,449.99,449.99,C749,Dallas
+2024-03-15,HDMI Cable,Electronics,10,14.99,149.90,C750,San Jose
+2024-03-16,Toaster,Appliances,2,39.99,79.98,C751,Austin
+2024-03-16,Standing Lamp,Furniture,1,79.99,79.99,C752,Jacksonville
+2024-03-16,Keyboard,Electronics,2,119.99,239.98,C753,Fort Worth
+2024-03-16,Air Fryer,Appliances,1,129.99,129.99,C754,Columbus
+2024-03-16,Nightstand,Furniture,1,149.99,149.99,C755,Charlotte
+2024-03-16,Monitor,Electronics,1,349.99,349.99,C756,San Francisco
+2024-03-16,Coffee Grinder,Appliances,1,59.99,59.99,C757,Indianapolis
+2024-03-16,Office Cabinet,Furniture,1,279.99,279.99,C758,Austin
+2024-03-16,Webcam,Electronics,1,89.99,89.99,C759,Memphis
+2024-03-16,Dishwasher,Appliances,1,599.99,599.99,C760,Boston
+2024-03-17,Laptop,Electronics,1,999.99,999.99,C761,New York
+2024-03-17,Coffee Maker,Appliances,2,79.99,159.98,C762,Los Angeles
+2024-03-17,Desk Chair,Furniture,1,299.99,299.99,C763,Chicago
+2024-03-17,USB Cable,Electronics,5,9.99,49.95,C764,Houston
+2024-03-17,Microwave,Appliances,1,149.99,149.99,C765,Phoenix
+2024-03-17,Bookshelf,Furniture,1,199.99,199.99,C766,Philadelphia
+2024-03-17,Wireless Mouse,Electronics,3,29.99,89.97,C767,San Antonio
+2024-03-17,Blender,Appliances,1,89.99,89.99,C768,San Diego
+2024-03-17,Office Desk,Furniture,1,449.99,449.99,C769,Dallas
+2024-03-17,HDMI Cable,Electronics,10,14.99,149.90,C770,San Jose
+2024-03-18,Toaster,Appliances,2,39.99,79.98,C771,Austin
+2024-03-18,Standing Lamp,Furniture,1,79.99,79.99,C772,Jacksonville
+2024-03-18,Keyboard,Electronics,2,119.99,239.98,C773,Fort Worth
+2024-03-18,Air Fryer,Appliances,1,129.99,129.99,C774,Columbus
+2024-03-18,Nightstand,Furniture,1,149.99,149.99,C775,Charlotte
+2024-03-18,Monitor,Electronics,1,349.99,349.99,C776,San Francisco
+2024-03-18,Coffee Grinder,Appliances,1,59.99,59.99,C777,Indianapolis
+2024-03-18,Office Cabinet,Furniture,1,279.99,279.99,C778,Austin
+2024-03-18,Webcam,Electronics,1,89.99,89.99,C779,Memphis
+2024-03-18,Dishwasher,Appliances,1,599.99,599.99,C780,Boston
+2024-03-19,Laptop,Electronics,1,999.99,999.99,C781,New York
+2024-03-19,Coffee Maker,Appliances,2,79.99,159.98,C782,Los Angeles
+2024-03-19,Desk Chair,Furniture,1,299.99,299.99,C783,Chicago
+2024-03-19,USB Cable,Electronics,5,9.99,49.95,C784,Houston
+2024-03-19,Microwave,Appliances,1,149.99,149.99,C785,Phoenix
+2024-03-19,Bookshelf,Furniture,1,199.99,199.99,C786,Philadelphia
+2024-03-19,Wireless Mouse,Electronics,3,29.99,89.97,C787,San Antonio
+2024-03-19,Blender,Appliances,1,89.99,89.99,C788,San Diego
+2024-03-19,Office Desk,Furniture,1,449.99,449.99,C789,Dallas
+2024-03-19,HDMI Cable,Electronics,10,14.99,149.90,C790,San Jose
+2024-03-20,Toaster,Appliances,2,39.99,79.98,C791,Austin
+2024-03-20,Standing Lamp,Furniture,1,79.99,79.99,C792,Jacksonville
+2024-03-20,Keyboard,Electronics,2,119.99,239.98,C793,Fort Worth
+2024-03-20,Air Fryer,Appliances,1,129.99,129.99,C794,Columbus
+2024-03-20,Nightstand,Furniture,1,149.99,149.99,C795,Charlotte
+2024-03-20,Monitor,Electronics,1,349.99,349.99,C796,San Francisco
+2024-03-20,Coffee Grinder,Appliances,1,59.99,59.99,C797,Indianapolis
+2024-03-20,Office Cabinet,Furniture,1,279.99,279.99,C798,Austin
+2024-03-20,Webcam,Electronics,1,89.99,89.99,C799,Memphis
+2024-03-20,Dishwasher,Appliances,1,599.99,599.99,C800,Boston
+2024-03-21,Laptop,Electronics,1,999.99,999.99,C801,New York
+2024-03-21,Coffee Maker,Appliances,2,79.99,159.98,C802,Los Angeles
+2024-03-21,Desk Chair,Furniture,1,299.99,299.99,C803,Chicago
+2024-03-21,USB Cable,Electronics,5,9.99,49.95,C804,Houston
+2024-03-21,Microwave,Appliances,1,149.99,149.99,C805,Phoenix
+2024-03-21,Bookshelf,Furniture,1,199.99,199.99,C806,Philadelphia
+2024-03-21,Wireless Mouse,Electronics,3,29.99,89.97,C807,San Antonio
+2024-03-21,Blender,Appliances,1,89.99,89.99,C808,San Diego
+2024-03-21,Office Desk,Furniture,1,449.99,449.99,C809,Dallas
+2024-03-21,HDMI Cable,Electronics,10,14.99,149.90,C810,San Jose
+2024-03-22,Toaster,Appliances,2,39.99,79.98,C811,Austin
+2024-03-22,Standing Lamp,Furniture,1,79.99,79.99,C812,Jacksonville
+2024-03-22,Keyboard,Electronics,2,119.99,239.98,C813,Fort Worth
+2024-03-22,Air Fryer,Appliances,1,129.99,129.99,C814,Columbus
+2024-03-22,Nightstand,Furniture,1,149.99,149.99,C815,Charlotte
+2024-03-22,Monitor,Electronics,1,349.99,349.99,C816,San Francisco
+2024-03-22,Coffee Grinder,Appliances,1,59.99,59.99,C817,Indianapolis
+2024-03-22,Office Cabinet,Furniture,1,279.99,279.99,C818,Austin
+2024-03-22,Webcam,Electronics,1,89.99,89.99,C819,Memphis
+2024-03-22,Dishwasher,Appliances,1,599.99,599.99,C820,Boston
+2024-03-23,Laptop,Electronics,1,999.99,999.99,C821,New York
+2024-03-23,Coffee Maker,Appliances,2,79.99,159.98,C822,Los Angeles
+2024-03-23,Desk Chair,Furniture,1,299.99,299.99,C823,Chicago
+2024-03-23,USB Cable,Electronics,5,9.99,49.95,C824,Houston
+2024-03-23,Microwave,Appliances,1,149.99,149.99,C825,Phoenix
+2024-03-23,Bookshelf,Furniture,1,199.99,199.99,C826,Philadelphia
+2024-03-23,Wireless Mouse,Electronics,3,29.99,89.97,C827,San Antonio
+2024-03-23,Blender,Appliances,1,89.99,89.99,C828,San Diego
+2024-03-23,Office Desk,Furniture,1,449.99,449.99,C829,Dallas
+2024-03-23,HDMI Cable,Electronics,10,14.99,149.90,C830,San Jose
+2024-03-24,Toaster,Appliances,2,39.99,79.98,C831,Austin
+2024-03-24,Standing Lamp,Furniture,1,79.99,79.99,C832,Jacksonville
+2024-03-24,Keyboard,Electronics,2,119.99,239.98,C833,Fort Worth
+2024-03-24,Air Fryer,Appliances,1,129.99,129.99,C834,Columbus
+2024-03-24,Nightstand,Furniture,1,149.99,149.99,C835,Charlotte
+2024-03-24,Monitor,Electronics,1,349.99,349.99,C836,San Francisco
+2024-03-24,Coffee Grinder,Appliances,1,59.99,59.99,C837,Indianapolis
+2024-03-24,Office Cabinet,Furniture,1,279.99,279.99,C838,Austin
+2024-03-24,Webcam,Electronics,1,89.99,89.99,C839,Memphis
+2024-03-24,Dishwasher,Appliances,1,599.99,599.99,C840,Boston
+2024-03-25,Laptop,Electronics,1,999.99,999.99,C841,New York
+2024-03-25,Coffee Maker,Appliances,2,79.99,159.98,C842,Los Angeles
+2024-03-25,Desk Chair,Furniture,1,299.99,299.99,C843,Chicago
+2024-03-25,USB Cable,Electronics,5,9.99,49.95,C844,Houston
+2024-03-25,Microwave,Appliances,1,149.99,149.99,C845,Phoenix
+2024-03-25,Bookshelf,Furniture,1,199.99,199.99,C846,Philadelphia
+2024-03-25,Wireless Mouse,Electronics,3,29.99,89.97,C847,San Antonio
+2024-03-25,Blender,Appliances,1,89.99,89.99,C848,San Diego
+2024-03-25,Office Desk,Furniture,1,449.99,449.99,C849,Dallas
+2024-03-25,HDMI Cable,Electronics,10,14.99,149.90,C850,San Jose
+2024-03-26,Toaster,Appliances,2,39.99,79.98,C851,Austin
+2024-03-26,Standing Lamp,Furniture,1,79.99,79.99,C852,Jacksonville
+2024-03-26,Keyboard,Electronics,2,119.99,239.98,C853,Fort Worth
+2024-03-26,Air Fryer,Appliances,1,129.99,129.99,C854,Columbus
+2024-03-26,Nightstand,Furniture,1,149.99,149.99,C855,Charlotte
+2024-03-26,Monitor,Electronics,1,349.99,349.99,C856,San Francisco
+2024-03-26,Coffee Grinder,Appliances,1,59.99,59.99,C857,Indianapolis
+2024-03-26,Office Cabinet,Furniture,1,279.99,279.99,C858,Austin
+2024-03-26,Webcam,Electronics,1,89.99,89.99,C859,Memphis
+2024-03-26,Dishwasher,Appliances,1,599.99,599.99,C860,Boston
+2024-03-27,Laptop,Electronics,1,999.99,999.99,C861,New York
+2024-03-27,Coffee Maker,Appliances,2,79.99,159.98,C862,Los Angeles
+2024-03-27,Desk Chair,Furniture,1,299.99,299.99,C863,Chicago
+2024-03-27,USB Cable,Electronics,5,9.99,49.95,C864,Houston
+2024-03-27,Microwave,Appliances,1,149.99,149.99,C865,Phoenix
+2024-03-27,Bookshelf,Furniture,1,199.99,199.99,C866,Philadelphia
+2024-03-27,Wireless Mouse,Electronics,3,29.99,89.97,C867,San Antonio
+2024-03-27,Blender,Appliances,1,89.99,89.99,C868,San Diego
+2024-03-27,Office Desk,Furniture,1,449.99,449.99,C869,Dallas
+2024-03-27,HDMI Cable,Electronics,10,14.99,149.90,C870,San Jose
+2024-03-28,Toaster,Appliances,2,39.99,79.98,C871,Austin
+2024-03-28,Standing Lamp,Furniture,1,79.99,79.99,C872,Jacksonville
+2024-03-28,Keyboard,Electronics,2,119.99,239.98,C873,Fort Worth
+2024-03-28,Air Fryer,Appliances,1,129.99,129.99,C874,Columbus
+2024-03-28,Nightstand,Furniture,1,149.99,149.99,C875,Charlotte
+2024-03-28,Monitor,Electronics,1,349.99,349.99,C876,San Francisco
+2024-03-28,Coffee Grinder,Appliances,1,59.99,59.99,C877,Indianapolis
+2024-03-28,Office Cabinet,Furniture,1,279.99,279.99,C878,Austin
+2024-03-28,Webcam,Electronics,1,89.99,89.99,C879,Memphis
+2024-03-28,Dishwasher,Appliances,1,599.99,599.99,C880,Boston
+2024-03-29,Laptop,Electronics,1,999.99,999.99,C881,New York
+2024-03-29,Coffee Maker,Appliances,2,79.99,159.98,C882,Los Angeles
+2024-03-29,Desk Chair,Furniture,1,299.99,299.99,C883,Chicago
+2024-03-29,USB Cable,Electronics,5,9.99,49.95,C884,Houston
+2024-03-29,Microwave,Appliances,1,149.99,149.99,C885,Phoenix
+2024-03-29,Bookshelf,Furniture,1,199.99,199.99,C886,Philadelphia
+2024-03-29,Wireless Mouse,Electronics,3,29.99,89.97,C887,San Antonio
+2024-03-29,Blender,Appliances,1,89.99,89.99,C888,San Diego
+2024-03-29,Office Desk,Furniture,1,449.99,449.99,C889,Dallas
+2024-03-29,HDMI Cable,Electronics,10,14.99,149.90,C890,San Jose
+2024-03-30,Toaster,Appliances,2,39.99,79.98,C891,Austin
+2024-03-30,Standing Lamp,Furniture,1,79.99,79.99,C892,Jacksonville
+2024-03-30,Keyboard,Electronics,2,119.99,239.98,C893,Fort Worth
+2024-03-30,Air Fryer,Appliances,1,129.99,129.99,C894,Columbus
+2024-03-30,Nightstand,Furniture,1,149.99,149.99,C895,Charlotte
+2024-03-30,Monitor,Electronics,1,349.99,349.99,C896,San Francisco
+2024-03-30,Coffee Grinder,Appliances,1,59.99,59.99,C897,Indianapolis
+2024-03-30,Office Cabinet,Furniture,1,279.99,279.99,C898,Austin
+2024-03-30,Webcam,Electronics,1,89.99,89.99,C899,Memphis
+2024-03-30,Dishwasher,Appliances,1,599.99,599.99,C900,Boston
+2024-03-31,Laptop,Electronics,1,999.99,999.99,C901,New York
+2024-03-31,Coffee Maker,Appliances,2,79.99,159.98,C902,Los Angeles
+2024-03-31,Desk Chair,Furniture,1,299.99,299.99,C903,Chicago
+2024-03-31,USB Cable,Electronics,5,9.99,49.95,C904,Houston
+2024-03-31,Microwave,Appliances,1,149.99,149.99,C905,Phoenix
+2024-03-31,Bookshelf,Furniture,1,199.99,199.99,C906,Philadelphia
+2024-03-31,Wireless Mouse,Electronics,3,29.99,89.97,C907,San Antonio
+2024-03-31,Blender,Appliances,1,89.99,89.99,C908,San Diego
+2024-03-31,Office Desk,Furniture,1,449.99,449.99,C909,Dallas
+2024-03-31,HDMI Cable,Electronics,10,14.99,149.90,C910,San Jose
